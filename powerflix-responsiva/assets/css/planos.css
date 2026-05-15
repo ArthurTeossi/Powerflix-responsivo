@@ -1,0 +1,328 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Montserrat, Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+:root{
+    --cor-principal: #ff0004;
+    --cor-fundo: #fffff3;
+    --cor-texto: #000;
+}
+
+body{
+    background-color: #f7f4ef;
+    overflow-x: hidden;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    background-color: var(--cor-principal);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 1000;
+}
+
+header h2{
+    color: white;
+    font-style: italic;
+    font-weight: 900;
+}
+
+header nav{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+header nav a{
+    color: white;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+header nav a:hover{
+    transform: scale(1.05);
+}
+
+.botao{
+    background-color: white;
+    color: var(--cor-principal);
+    padding: 6px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.banner{
+    width: 100%;
+    background-color: #f1ede8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 120px 20px 40px;
+}
+
+.titulo-banner{
+    background-color: var(--cor-principal);
+    padding: 12px 30px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.titulo-banner h1{
+    color: white;
+    font-size: 28px;
+}
+
+.info{
+    width: 100%;
+    max-width: 1000px;
+    background-color: #ece7e0;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    gap: 20px;
+}
+
+.texto-info h3{
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.texto-info p{
+    color: #666;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.info img{
+    width: 70px;
+    height: auto;
+}
+
+.planos{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 50px 20px;
+}
+
+.card{
+    width: 100%;
+    max-width: 300px;
+    background-color: white;
+    border: 2px solid #e0e0e0;
+    border-radius: 15px;
+    padding: 25px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.destaque{
+    border: 2px solid #ff7a00;
+}
+
+.tag{
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ff7a00;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.topo-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.topo-card img{
+    width: 25px;
+}
+
+.topo-card h2{
+    font-size: 28px;
+}
+
+.descricao{
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.card h1{
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.card h1 span{
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.card ul{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.card ul li{
+    font-size: 14px;
+    color: #444;
+}
+
+.card button{
+    width: 100%;
+    height: 45px;
+    background-color: #ff7a00;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover{
+    transform: scale(1.03);
+}
+
+.fidelidade{
+    text-align: center;
+    margin-top: 15px;
+    color: #666;
+    font-size: 13px;
+}
+
+footer{
+    width: 100%;
+    min-height: 70px;
+    background-color: var(--cor-principal);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    flex-wrap: wrap; 
+    gap: 15px;
+}
+
+footer p{
+    color: white;
+    font-size: 14px;
+}
+
+.icones{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icones p{
+    font-weight: bold;
+    color: white;
+}
+
+.icones img{
+    width: 28px;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    header nav {
+        gap: 10px;
+    }
+    
+    header nav a {
+        font-size: 14px;
+    }
+
+    .info {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 20px;
+    }
+
+    .info img {
+        order: -1;
+        width: 60px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 0 10px;
+    }
+
+    header h2 {
+        font-size: 16px;
+    }
+
+    header nav {
+        gap: 8px;
+    }
+
+    header nav a {
+        font-size: 11px;
+    }
+
+    .botao {
+        padding: 5px 8px;
+        border-radius: 6px;
+    }
+
+    .banner {
+        padding-top: 100px;
+    }
+
+    .titulo-banner {
+        padding: 10px 20px;
+        width: 100%;
+    }
+
+    .titulo-banner h1 {
+        font-size: 20px;
+    }
+
+    .planos {
+        padding: 30px 15px;
+        gap: 25px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
